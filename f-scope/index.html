@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <title>FoxilloScope</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #111;
+            color: #0f0;
+            font: 16px monospace;
+            padding: 28px 20px;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        h1 { font-size: 28px; margin-bottom: 6px; color: #0f0; }
+        .tagline { color: #888; margin-bottom: 20px; font-size: 15px; }
+        .card {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 4px;
+            padding: 18px;
+            margin-bottom: 24px;
+            line-height: 1.6;
+            color: #ccc;
+            font-size: 16px;
+        }
+        ul.nav-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        ul.nav-links li a {
+            display: block;
+            background: #1a1a1a;
+            border: 1px solid #0f0;
+            color: #0f0;
+            padding: 14px 18px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 18px;
+            transition: background 0.15s, color 0.15s;
+        }
+        ul.nav-links li a:hover {
+            background: #0f0;
+            color: #000;
+        }
+        ul.nav-links li a small {
+            display: block;
+            color: #888;
+            font-size: 14px;
+            margin-top: 6px;
+        }
+        ul.nav-links li a:hover small {
+            color: #222;
+        }
+        footer {
+            margin-top: 32px;
+            color: #666;
+            font-size: 14px;
+        }
+        footer a { color: #888; }
+    </style>
+</head>
+<body>
+    <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 20px;">
+        <img src="logo.png" alt="FoxilloScope Logo" style="height: 96px; width: auto;">
+        <h1>FoxilloScope</h1>
+    </div>
+    <div class="card">
+        A dual-channel, 8 MHz sampling, 12-bit wireless digital oscilloscope.
+        Built around low-cost hardware (ST Nucleo-G474RE &amp; ESP32-C3).
+        Real-time signal streaming in your browser over Wi-Fi or Bluetooth LE (BLE).
+    </div>
+
+    <ul class="nav-links">
+        <li>
+            <a href="scope.html">
+                Oscilloscope UI
+                <small>Main real-time waveform display and controls</small>
+            </a>
+        </li>
+        <li>
+            <a href="cheatsheet.html">
+                UI Cheat Sheet
+                <small>Interactive guide for controls and gesture shortcuts</small>
+            </a>
+        </li>
+        <li>
+            <a href="https://github.com/elmot/FoxilloScope/blob/master/README.md" target="_blank" rel="noopener">
+                Getting Started Guide (README.md)
+                <small>Hardware setup, wiring diagrams, and quick start guide on GitHub</small>
+            </a>
+        </li>
+        <li>
+            <a href="sticker/">
+                Printable Device Label Generator
+                <small>Generate printable device sticker with QR codes for Wi-Fi & web URLs</small>
+            </a>
+        </li>
+        <li>
+            <a href="https://github.com/elmot/FoxilloScope" target="_blank" rel="noopener">
+                GitHub Repository
+                <small>Source code, schematics, and developer documentation</small>
+            </a>
+        </li>
+        <li>
+            <a href="flasher.html">
+                ESP32 Web Flasher
+                <small>Firmware flasher utility for ESP32-C3 part</small>
+            </a>
+        </li>
+        <li>
+            <a href="/">
+                Elmot Home Page
+            </a>
+        </li>
+    </ul>
+
+</body>
+</html>
